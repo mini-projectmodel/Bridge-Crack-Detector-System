@@ -29,7 +29,7 @@ if uploaded_file is not None:
     image_resized = ImageOps.fit(image, target_size, Image.Resampling.LANCZOS)
     img_array = np.asarray(image_resized)
 
-    # --- THE FIX: Apply preprocessing here ---
+    # THE FIX: Apply preprocessing here ---
     img_array = preprocess_input(img_array)  # <--- THIS LINE WAS MISSING
 
     img_batched = np.expand_dims(img_array, axis=0)  # Shape: (1, 224, 224, 3)

@@ -5,7 +5,7 @@ A Deep learning model for Deck  bridges Crack detection
 ## Overview
 This project provides an automated Computer Vision solution for identifying structural defects in concrete bridge decks. Utilizing deep transfer learning, the system performs binary image classification to distinguish between **Cracked** and **Uncracked** concrete surfaces in real time.
 
-* **Live Interactive Web Application:** [https://bridge-crack-detector-system.streamlit.app]
+* **Live Interactive Web Application:** [https://bridge-crack-detector-system1.streamlit.app]
 
 ---
 
@@ -50,7 +50,8 @@ Follow these step-by-step instructions to clone, set up, and run the project loc
 ### Step 1: Clone the Repository
 ```bash
 git clone [https://github.com/YourUsername/concrete-crack-detection.git](https://github.com/YourUsername/concrete-crack-detection.git)
-cd concrete-crack-detection```
+cd concrete-crack-detection
+```
 
 ### Step 2: Create and activate a virtual environment
 

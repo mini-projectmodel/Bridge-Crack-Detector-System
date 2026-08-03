@@ -66,7 +66,7 @@ streamlit run app.py
 ```
 
 ## 4. Repository Structure
-
+```bash
 concrete-crack-detection/
 ├── dataset/                  # Dataset folder (Ignored by Git)
 ├── app.py                    # Streamlit Web Application Interface
@@ -74,3 +74,4 @@ concrete-crack-detection/
 ├── requirements.txt          # Python Dependency List
 ├── Notebooks/                # Rules for excluding unnecessary files
 └── README.md                 # Project Documentation
+```
